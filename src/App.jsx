@@ -87,7 +87,7 @@ const App = () => {
           </div>
           
           <h1 className="text-6xl md:text-8xl lg:text-9xl font-black tracking-tighter mb-8 leading-[0.9] animate-fade-in-up delay-100">
-            <span className="bg-gradient-to-b from-white via-white to-white/40 bg-clip-text text-transparent">AJAY KUMAR</span>
+            <span className="bg-gradient-to-b from-white via-white to-white/40 bg-clip-text text-transparent">AJAY SHAKYA</span>
           </h1>
           
           <div className="h-16 md:h-20 overflow-hidden mb-8 animate-fade-in-up delay-200">
@@ -112,7 +112,7 @@ const App = () => {
              </button>
              <a 
                 href="/Ajay_AzureDE.pdf" 
-                download="Ajay_Kumar_Resume.pdf"
+                download="Ajay_Shakya_Resume.pdf"
                 className="px-8 py-4 bg-white/5 text-white font-bold rounded-2xl border border-white/10 hover:bg-white/10 transition-all flex items-center gap-3 backdrop-blur-md cursor-pointer"
              >
                 <Download size={20} /> Download Resume
@@ -121,7 +121,7 @@ const App = () => {
 
           {/* Metrics Teaser */}
           <div className="mt-24 grid grid-cols-2 md:grid-cols-4 gap-8 w-full max-w-4xl border-t border-white/5 pt-8 animate-fade-in-up delay-700">
-             <MetricItem value="4.5+" label="Years Experience" />
+             <MetricItem value="5.5+" label="Years Experience" />
              <MetricItem value="200+" label="Pipelines Built" />
              <MetricItem value="TB+" label="Data Processed" />
              <MetricItem value="High" label="Business Impact" />
@@ -134,7 +134,7 @@ const App = () => {
            <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
               <div className="text-lg text-zinc-400 leading-relaxed space-y-6">
                  <p>
-                    I am a <strong className="text-white">Senior Data Engineer</strong> with over 4.5 years of experience building resilient data infrastructure for enterprise-grade applications. My expertise lies in designing <strong className="text-white">ETL/ELT frameworks</strong> that handle high-velocity data ingestion and transformation.
+                    I am a <strong className="text-white">Senior Data Engineer</strong> with over 5.5 years of experience building resilient data infrastructure for enterprise-grade applications. My expertise lies in designing <strong className="text-white">ETL/ELT frameworks</strong> that handle high-velocity data ingestion and transformation.
                  </p>
                  <p>
                     I have orchestrated over <strong className="text-white">200+ pipelines</strong> handling both batch and real-time streaming data from diverse sources like <strong className="text-white">SAP (HANA, H4P, B4P), SFTP, and REST APIs</strong>. My focus is on building fault-tolerant systems that optimize cloud costs while ensuring data integrity.
@@ -195,9 +195,19 @@ const App = () => {
           
           <div className="relative border-l border-white/10 ml-4 md:ml-6 space-y-12">
              <ExperienceNode 
-                company="Lagozon Technologies"
+                company="TD Bank"
+                role="Senior Data Engineer"
+                period="Jul 2026 - Present"
+                location="Bengaluru, India"
+                description={[
+                   "Details to follow — role in progress."
+                ]}
+                active
+             />
+             <ExperienceNode 
+                company="Lagozon Technologies (EssilorLuxottica — Payroll)"
                 role="Senior Consultant Data Engineer"
-                period="Sep 2025 - Present"
+                period="Sep 2025 - Jul 2026"
                 location="Bengaluru, India"
                 description={[
                    "Orchestrated 200+ batch & streaming pipelines handling daily, weekly, and monthly frequencies.",
@@ -205,7 +215,6 @@ const App = () => {
                    "Integrated diverse enterprise sources including SAP (H4P, HANA, B4P, LUP systems), SFTP Servers, SQL Server, and REST APIs.",
                    "Developed scalable AI solutions transforming business problems into insights using Azure AI."
                 ]}
-                active
              />
              <ExperienceNode 
                 company="Lagozon Technologies"
@@ -276,12 +285,13 @@ const App = () => {
               />
 
               <ProjectCard 
-                 title="Enterprise SCD Type 2 Framework"
-                 category="Data Warehousing"
-                 tags={['PySpark', 'Databricks', 'Delta Lake']}
-                 metrics={['40% Dev Time Saved', 'Fully Parameterized']}
-                 description="Engineered a reusable, fully parameterized PySpark framework on Databricks for handling Slowly Changing Dimensions (Type 2). Standardized historical data tracking across multiple enterprise datasets."
+                 title="Deals & Coupons — Affiliate Automation Engine"
+                 category="Automation & E-commerce"
+                 tags={['Redis', 'PostgreSQL', 'Telegram API', 'Facebook Graph API', 'Amazon Creator API']}
+                 metrics={['24/7 on Raspberry Pi', 'Multi-Platform Publishing', 'Zero Manual Steps']}
+                 description="Built a headless deal-scraping and publishing engine that listens to major e-commerce Telegram channels, scrapes and normalizes product data, converts links into affiliate links, generates branded Deal Cards, and auto-publishes to Telegram, Instagram, and Facebook — running continuously on a Raspberry Pi."
                  link="#"
+                 extraIcons={[<ShoppingCart size={14}/>]}
               />
 
               <ProjectCard 
@@ -329,7 +339,7 @@ const App = () => {
         </section>
 
         <footer className="mt-32 border-t border-white/5 pt-8 text-center text-zinc-600 text-sm">
-           <p>© 2025 Ajay Kumar.</p>
+           <p>© 2026 Ajay Shakya.</p>
         </footer>
 
       </main>
